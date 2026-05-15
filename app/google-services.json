@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "542374159469",
+    "project_id": "kaushalya123-e797e",
+    "storage_bucket": "kaushalya123-e797e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:542374159469:android:2329ab769ab6fa9a568b64",
+        "android_client_info": {
+          "package_name": "com.example.kaushalya"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAysnCTt0WDPcE4vAhTBP9w7r3WqE_AF0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

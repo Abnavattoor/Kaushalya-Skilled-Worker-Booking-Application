@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Available Workers"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#000"/>
+
+        <!-- Worker 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginTop="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ravi Kumar - Plumber"
+                android:textSize="18sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="₹500/day ⭐ 4.5"/>
+
+            <Button
+                android:id="@+id/btnBookWorker"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Book Worker"
+                android:backgroundTint="#6200EE"/>
+        </LinearLayout>
+
+        <!-- Worker 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginTop="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Suresh - Electrician"
+                android:textSize="18sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="₹600/day ⭐ 4.8"/>
+
+            <Button
+                android:id="@+id/btnBookWorker2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Book Worker"
+                android:backgroundTint="#6200EE"/>
+        </LinearLayout>
+
+        <!-- Worker 3 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginTop="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Manoj - Carpenter"
+                android:textSize="18sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="₹450/day ⭐ 4.2"/>
+
+            <Button
+                android:id="@+id/btnBookWorker3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Book Worker"
+                android:backgroundTint="#6200EE"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
